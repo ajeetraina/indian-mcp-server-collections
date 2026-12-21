@@ -150,6 +150,7 @@ This repository includes automated tools to discover and track MCP servers:
 
 - **`npm run update`** - Search GitHub for India-related MCP servers across all categories
 - **`npm run scan-government`** - Scan Indian government organizations for MCP server implementations
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 These tools help keep the repository up-to-date with the latest MCP server developments.
 
